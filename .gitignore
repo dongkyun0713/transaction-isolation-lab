@@ -1,0 +1,13 @@
+/build/
+/.gradle/
+/.idea/
+*.iml
+
+# Local/editor files
+.DS_Store
+
+# Reference drafts and copied examples
+/ex.md
+/ex2.md
+/scenario.md
+/transaction-blog.md
